@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hasnat Hossain Rifat | Portfolio</title>
+
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background-color: #f4f6f8;
+      color: #1e293b;
+      line-height: 1.6;
+    }
+
+    header {
+      background-color: #0f172a;
+      color: white;
+      padding: 16px 25px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    header a {
+      color: #cbd5e1;
+      text-decoration: none;
+      margin-left: 15px;
+    }
+
+    header .logo {
+      color: white;
+      font-size: 19px;
+      font-weight: bold;
+      margin-left: 0;
+    }
+
+    main {
+      max-width: 700px;
+      margin: 24px auto;
+      padding: 0 15px;
+    }
+
+    section {
+      background-color: white;
+      border: 1px solid #cbd5e1;
+      border-radius: 8px;
+      padding: 20px;
+      margin-bottom: 16px;
+    }
+
+    h1 {
+      margin: 0 0 6px;
+      font-size: 25px;
+    }
+
+    h2 {
+      margin: 0 0 10px;
+      font-size: 19px;
+    }
+
+    p {
+      margin: 0 0 8px;
+      color: #475569;
+    }
+
+    .subtitle {
+      color: #0284c7;
+      font-weight: bold;
+    }
+
+    input, textarea {
+      width: 100%;
+      padding: 10px;
+      margin-bottom: 10px;
+      border: 1px solid #cbd5e1;
+      border-radius: 6px;
+      font-family: Arial, sans-serif;
+      font-size: 14px;
+    }
+
+    button {
+      width: 100%;
+      padding: 11px;
+      background-color: #3b82f6;
+      color: white;
+      border: none;
+      border-radius: 6px;
+      font-size: 15px;
+      font-weight: bold;
+      cursor: pointer;
+    }
+
+    button:hover {
+      background-color: #2563eb;
+    }
+
+    #status {
+      margin: 10px 0 0;
+      color: #16a34a;
+      font-weight: bold;
+    }
+
+    footer {
+      text-align: center;
+      padding: 16px;
+      color: #64748b;
+      font-size: 14px;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <a href="#top" class="logo">Hasnat Rifat</a>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact Me</a>
+    </nav>
+  </header>
+
+  <main id="top">
+
+    <section>
+      <h1>Hasnat Hossain Rifat</h1>
+      <p class="subtitle">ID: E261008 | CCE Student, IIUC</p>
+      <p>Interested in backend development, Linux systems, and simple web pages.</p>
+    </section>
+
+    <section id="about">
+      <h2>About</h2>
+      <p>Computer and Communication Engineering student learning programming, networking, and clean web design.</p>
+    </section>
+
+    <section id="skills">
+      <h2>Skills</h2>
+      <p>HTML • CSS • C • Python • Java • Linux • Git</p>
+    </section>
+
+    <section id="projects">
+      <h2>Projects</h2>
+      <p><strong>TCP Server (Python):</strong> Basic server handling client connections.</p>
+      <p><strong>Linux Network Lab:</strong> Virtual namespaces and routing practice.</p>
+      <p><strong>Portfolio Site:</strong> Simple static page using HTML and CSS.</p>
+    </section>
+
+    <section id="contact">
+      <h2>Contact Me</h2>
+      <form onsubmit="sendMessage(event)">
+        <input type="text" id="name" placeholder="Your Name" required>
+        <input type="email" id="email" placeholder="Your Email" required>
+        <textarea id="message" placeholder="Your Message" rows="4" required></textarea>
+        <button type="submit">Send Message</button>
+      </form>
+      <p id="status"></p>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Hasnat Hossain Rifat (E261008)</p>
+  </footer>
+
+  <script>
+    function sendMessage(event) {
+      event.preventDefault();
+      var name = document.getElementById("name").value;
+      document.getElementById("status").innerText = "Thank you, " + name + "! Your message has been sent.";
+      event.target.reset();
+    }
+  </script>
+
+</body>
+</html>
